@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "echo probe-install",
+  "buildCommand": "node dump.js || true",
+  "outputDirectory": "public"
+}
